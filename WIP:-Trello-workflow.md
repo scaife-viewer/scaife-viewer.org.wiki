@@ -17,7 +17,7 @@ For development cards, this column signifies that the feature or bug is ready fo
 
 **Ready for Review**
 
-After a feature or bug has passed peer review and been merged, the developer should notify the product owner (`@jtauber`) team that the feature has been implemented and provide a link to a preview deploy and/or screenshots demonstrating the feature.
+After a feature or bug has passed peer review and been merged, the developer should notify the product owner (currently `@jtauber`) that the feature has been implemented and provide a link to a preview deploy and/or screenshots demonstrating the feature.
 
 If the feature has been implemented as defined by the acceptance criteria, the product owner will move the card to "Done/Accepted".
 
@@ -25,7 +25,7 @@ If further changes are required, the "BLOCKED" label should be applied to the ca
 
 **Done / Accepted**
 
-Once a feature has been implemented and accepted, the product owner move the card to "Done / Accepted".
+Once a feature has been implemented and accepted, the product owner moves the card to "Done / Accepted".
 
 **Done Last Month**
 
