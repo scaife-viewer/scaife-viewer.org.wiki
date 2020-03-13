@@ -1,12 +1,12 @@
 The Scaife Viewer team currently uses three boards to coordinate development:
 
-* **[Scaife : Roadmap](#scaife-roadmap)**
-* **[Scaife : Planning](#scaife-planning)**
-* **[Scaife : Development](#scaife-development)**
+* **[Scaife : Roadmap](#scaife--roadmap)**
+* **[Scaife : Planning](#scaife--planning)**
+* **[Scaife : Development](#scaife--development)**
 
 See below for an overview of each board and an explanation on how they relate to one another.
 
-## [Scaife Roadmap](https://trello.com/b/sLtXRP7g/scaife-roadmap)
+## [Scaife : Roadmap](https://trello.com/b/sLtXRP7g/scaife-roadmap)
 _Used to track high-level functionality across the Scaife Viewer ecosystem_
 
 The labels attached to cards help to indicate which subsystems will require changes to implement the new functionality.
@@ -48,7 +48,7 @@ Features related to improving localization / accessibility
 
 
 
-## [Scaife Planning](https://trello.com/b/xvzKG4Iv/scaife-planning)
+## [Scaife : Planning](https://trello.com/b/xvzKG4Iv/scaife-planning)
 
 _Used to plan out concrete epics that implement features, and track future improvements to existing features_
 
