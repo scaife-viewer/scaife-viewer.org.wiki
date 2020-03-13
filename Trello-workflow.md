@@ -54,11 +54,11 @@ _Used to plan out concrete epics that implement features, and track future impro
 
 ### Lists
 
-**Backlog : *** 
+**Backlog : \*** 
 
 Capture future improvements to an existing feature area
 
-**Epics to Groom : ***
+**Epics to Groom : \***
 
 Used to collect individual cards that make up a concrete epic that implements a feature
 
@@ -83,7 +83,7 @@ The previous "Done Last Quarter" will change to a "Done YYYY-##" list that will 
 
 ## [Scaife : Development](https://trello.com/b/oMQEGhWC/scaife-development)
 
-_Used to track implemenation of user stories relating to the epics groomed on the planning board._
+_Used to track implementation of user stories relating to the epics groomed on the planning board._
 
 ### Lists
 **Inbox**
