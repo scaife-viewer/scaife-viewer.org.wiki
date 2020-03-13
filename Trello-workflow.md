@@ -1,8 +1,8 @@
 The Scaife Viewer team currently uses three boards to coordinate development:
 
-* **Scaife : Roadmap**
-* **Scaife : Planning**
-* **Scaife : Development**
+* **[Scaife : Roadmap](#scaife-roadmap)**
+* **[Scaife : Planning](#scaife-planning)**
+* **[Scaife : Development](#scaife-development)**
 
 See below for an overview of each board and an explanation on how they relate to one another.
 
