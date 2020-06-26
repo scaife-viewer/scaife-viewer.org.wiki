@@ -12,6 +12,9 @@ Supported formats:
 - CSV
 
 Header:
+
+Header row values should match the attributes on the `Token` model:
+
 ```
 ve_ref,value,word_value,lemma,gloss,part_of_speech,tag,case,mood
 ```
