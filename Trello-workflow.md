@@ -104,7 +104,7 @@ For development cards, this column signifies that the feature or bug is ready fo
 
 **Ready for Review**
 
-After a feature or bug has passed peer review and been merged, the developer should notify the product owner (currently `@jtauber`) that the feature has been implemented and provide a link to a preview deploy and/or screenshots demonstrating the feature.
+After a feature or bug has passed peer review and been approved, the developer should notify the product owner (currently `@jtauber`) that the feature has been implemented and provide a link to a preview deploy and/or screenshots demonstrating the feature.
 
 If the feature has been implemented as defined by the acceptance criteria, the product owner will move the card to "Done/Accepted".
 
@@ -114,9 +114,11 @@ If further changes are required, the "BLOCKED" label should be applied to the ca
 
 Once a feature has been implemented and accepted, the product owner moves the card to "Done / Accepted".
 
+The release manager (currently `@jacobwegner`)  will then merge the approved PR into `develop` and deploy to the QA instance.
+
 **Deployed This Month**
 
-After features have been accepted by the product owner, the release manager (currently `@jacobwegner`) will prepare a release PR from `develop` to `master`.  Once the release PR is closed, a new version of the applicable site (*sv-mini* or *explorehomer*) will be deployed.
+After features have been accepted by the product owner, the release manager will prepare a release PR from `develop` to `master`.  Once the release PR is closed, a new version of the applicable site (*sv-mini* or *explorehomer*) will be deployed.
 
 **Deployed Last Month**
 
