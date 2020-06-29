@@ -52,7 +52,7 @@ Resolver data structure:
   "text_groups": {
     "urn:cts:greekLit:tlg0012:": {
       "urn": "urn:cts:greekLit:tlg0012:",
-      "nodeKind": "textgroup",
+      "node_kind": "textgroup",
       "name": [
         {
           "lang": "eng",
@@ -64,8 +64,8 @@ Resolver data structure:
   "works": {
     "urn:cts:greekLit:tlg0012.tlg001:": {
       "urn": "urn:cts:greekLit:tlg0012.tlg001:",
-      "groupUrn": "urn:cts:greekLit:tlg0012:",
-      "nodeKind": "work",
+      "group_urn": "urn:cts:greekLit:tlg0012:",
+      "node_kind": "work",
       "lang": "grc",
       "title": [
         {
@@ -76,17 +76,18 @@ Resolver data structure:
       "versions": [
         {
           "urn": "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:",
-          "nodeKind": "version",
-          "versionKind": "edition",
-          "firstPassageUrn": "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.7",
-          "citationScheme": [
+          "node_kind": "version",
+          "version_kind": "edition",
+          "lang": "grc",
+          "first_passage_urn": "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.7",
+          "citation_scheme": [
             "book",
             "line"
           ],
-          "title": [
+          "label": [
             {
               "lang": "eng",
-              "value": "Iliad, Homeri Opera"
+              "value": "Iliad (Greek Text of Munro & Allen)"
             }
           ],
           "description": [
@@ -101,7 +102,7 @@ Resolver data structure:
     "urn:cts:greekLit:tlg0012.tlg002:": {
       "urn": "urn:cts:greekLit:tlg0012.tlg002:",
       "groupUrn": "urn:cts:greekLit:tlg0012:",
-      "nodeKind": "work",
+      "node_kind": "work",
       "lang": "grc",
       "title": [
         {
@@ -112,17 +113,18 @@ Resolver data structure:
       "versions": [
         {
           "urn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:",
-          "nodeKind": "version",
-          "versionKind": "edition",
-          "firstPassageUrn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.1-1.10",
-          "citationScheme": [
+          "node_kind": "version",
+          "version_kind": "edition",
+          "lang": "grc",
+          "first_passage_urn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.1-1.10",
+          "citation_scheme": [
             "book",
             "line"
           ],
-          "title": [
+          "label": [
             {
               "lang": "eng",
-              "value": "Odyssey, Loeb classical library"
+              "value": "Odyssey (Greek Text of Murray)"
             }
           ],
           "description": [
@@ -137,19 +139,21 @@ Resolver data structure:
   },
   "versions": {
     "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:": {
+      "format": "txt",
       "path": "/Users/jwegner/Data/development/repos/scaife-viewer/explorehomer-atlas/data/library/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.txt",
       "urn": "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:",
-      "nodeKind": "version",
-      "versionKind": "edition",
-      "firstPassageUrn": "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.7",
-      "citationScheme": [
+      "node_kind": "version",
+      "version_kind": "edition",
+      "lang": "grc",
+      "first_passage_urn": "urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:1.1-1.7",
+      "citation_scheme": [
         "book",
         "line"
       ],
-      "title": [
+      "label": [
         {
           "lang": "eng",
-          "value": "Iliad, Homeri Opera"
+          "value": "Iliad (Greek Text of Munro & Allen)"
         }
       ],
       "description": [
@@ -160,19 +164,21 @@ Resolver data structure:
       ]
     },
     "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:": {
+      "format": "txt",
       "path": "/Users/jwegner/Data/development/repos/scaife-viewer/explorehomer-atlas/data/library/tlg0012/tlg002/tlg0012.tlg002.perseus-grc2.txt",
       "urn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:",
-      "nodeKind": "version",
-      "versionKind": "edition",
-      "firstPassageUrn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.1-1.10",
-      "citationScheme": [
+      "node_kind": "version",
+      "version_kind": "edition",
+      "lang": "grc",
+      "first_passage_urn": "urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:1.1-1.10",
+      "citation_scheme": [
         "book",
         "line"
       ],
-      "title": [
+      "label": [
         {
           "lang": "eng",
-          "value": "Odyssey, Loeb classical library"
+          "value": "Odyssey (Greek Text of Murray)"
         }
       ],
       "description": [
